@@ -1,0 +1,6 @@
+﻿  07.02.2026  PRAKTOS.cpp
+C:\Users\xarko\source\repos\07.02.2026  PRAKTOS\07.02.2026  PRAKTOS\07.02.2026  PRAKTOS.cpp(21,22): warning C4244: +=: преобразование "float" в "int", возможна потеря данных
+C:\Users\xarko\source\repos\07.02.2026  PRAKTOS\07.02.2026  PRAKTOS\07.02.2026  PRAKTOS.cpp(26,25): warning C4244: =: преобразование "float" в "int", возможна потеря данных
+C:\Users\xarko\source\repos\07.02.2026  PRAKTOS\07.02.2026  PRAKTOS\07.02.2026  PRAKTOS.cpp(31,25): warning C4244: =: преобразование "float" в "int", возможна потеря данных
+C:\Users\xarko\source\repos\07.02.2026  PRAKTOS\07.02.2026  PRAKTOS\07.02.2026  PRAKTOS.cpp(34,15): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+  07.02.2026  PRAKTOS.vcxproj -> C:\Users\xarko\source\repos\07.02.2026  PRAKTOS\x64\Debug\07.02.2026  PRAKTOS.exe
